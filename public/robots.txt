@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://karla-portfolio-en7y.vercel.app/sitemap.xml

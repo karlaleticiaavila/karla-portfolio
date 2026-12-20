@@ -20,7 +20,7 @@ export default function About() {
           </h2>
 
           <p className="mb-6 max-w-xl text-sm leading-7 text-white/70 md:text-base">
-            I’m a frontend and full-stack developer focused on building
+            I’m Karla Leticia Ávila, a Mexican frontend and full-stack developer focused on building
             responsive, production-ready web experiences with React, Next.js,
             TypeScript, and modern web tooling. My work spans full-stack
             applications, client websites, digital infrastructure, and creative
@@ -41,6 +41,14 @@ export default function About() {
             and client-facing delivery. I enjoy turning complex requirements
             into experiences that feel clear, intentional, and complete.
           </p>
+
+          <p lang="es" className="mt-6 max-w-xl text-sm leading-7 text-white/70 md:text-base">
+            Soy desarrolladora web mexicana, especializada en interfaces responsivas, aplicaciones web y soluciones digitales.
+          </p>
+
+          <a href="https://www.karlathearcher.com/" target="_blank" rel="noopener noreferrer" className="mt-6 inline-block text-sm underline text-white/70">
+            Fashion portfolio — Karla the Archer
+          </a>
         </div>
 
         <div className="relative h-[400px] w-full overflow-hidden rounded-[2rem] border border-[#eae3d5]/10">
