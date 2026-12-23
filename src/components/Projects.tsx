@@ -226,7 +226,7 @@ export default function Projects() {
         </div>
 
         <div className="grid gap-6 md:grid-cols-2">
-          {projects.map((project, index) => (
+          {projects.filter((project) => project.id !== "joining-bridges").map((project, index) => (
             <article
               key={project.id}
               className="project-card group relative flex min-h-[520px] overflow-hidden rounded-[2rem] border border-[#eae3d5]/10 bg-white/[0.03] p-7 transition-colors duration-500 hover:border-[#eae3d5]/30 hover:bg-white/[0.06] sm:p-8"
@@ -317,6 +317,17 @@ export default function Projects() {
             </article>
           ))}
         </div>
+        <details className="mt-12 border-t border-white/10 pt-5 text-sm text-white/65">
+          <summary className="cursor-pointer text-[#eae3d5]">Additional client work</summary>
+          {projects.filter((project) => project.id === "joining-bridges").map((project) => (
+            <div key={project.id} className="mt-4 max-w-2xl space-y-3">
+              <h3 className="text-base font-medium text-[#eae3d5]">{project.title}</h3>
+              <p className="leading-7">{project.description}</p>
+              <p>{project.tech.join(" · ")}</p>
+              {project.live && <a href={project.live} target="_blank" rel="noreferrer" className="inline-block underline underline-offset-4">View website</a>}
+            </div>
+          ))}
+        </details>
       </div>
     </section>
   );
